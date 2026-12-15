@@ -1,0 +1,14 @@
+*.blend[0-9]*
+*.tmp
+*.zip
+*.mp4
+*.mov
+*.wav
+*.flac
+*.mp3
+render/
+renders/
+cache/
+__pycache__/
+.DS_Store
+Thumbs.db
